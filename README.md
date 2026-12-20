@@ -1,6 +1,6 @@
 # CourseHelper
 
-Students juggle courses, deadlines, and documents across a dozen tools. CourseHelper is a full-stack Java desktop application that centralizes it all, with an agentic AI assistant that autonomously selects and calls backend tools to answer questions about their schedule and uploaded course materials.
+Students juggle courses, deadlines, and documents across a dozen tools. CourseHelper is a full-stack Java desktop application that centralizes it all, with an agentic AI assistant that autonomously selects and calls backend tools to answer questions about students' schedule and uploaded course materials.
 
 
 ![CI](https://github.com/mclem6/course-helper/actions/workflows/ci.yml/badge.svg)
